@@ -23,6 +23,6 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.material:material-icons-extended")
-    implementation("com.nlf.calendar:lunar:1.7.4")
+    implementation("cn.6tail:lunar:1.7.4")
     debugImplementation("androidx.compose.ui:ui-tooling")
 }
